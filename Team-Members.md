@@ -6,8 +6,8 @@ The name "TestCentric" comes from the notion of **Test-Centric Development**, an
 
 Now retired, Charlie continues to work on software projects like this one, conduct workshops and accept occasional short-term coaching jobs. See more at Charlie's <a href="http://charliepoole.org">website</a> or his blog, <a href="http://charliepoole.org/blog">It's the Tests</a>.
 
-## Manfred Lange
-
 ## Mikkel Nylander Bundgaard
+
+## Manfred Lange
 
 ## Robert Snyder
