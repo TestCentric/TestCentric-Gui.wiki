@@ -1,0 +1,1 @@
+<p align="center">Copyright (c) 2018 Charlie Poole</p>
