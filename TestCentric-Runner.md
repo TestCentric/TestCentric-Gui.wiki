@@ -4,17 +4,23 @@
 
 The **TestCentric** Runner shows the tests in an tree display on the left of the main window and provides a visual indication of the success or failure of the tests. It allows you to selectively run single tests or suites and reloads automatically as you modify and re-compile your code. The following is a screenshot of the runner after running the tests in a sample assembly.
 
-IMAGE
+[[images/testcentric.png]]
+
+In this example, there were a total of 31 test cases, of which 21 were run.
 
 ### Tree Display
 
-The test tree uses symbols, which allow those who are unable to easily distinguish colors to determine the test status. By default, successful tests are colored green, with a check mark. Tests that are ignored are marked with a yellow circle, containing a question mark. If any tests had failed, they would be marked red, with an X symbol.
+The test tree uses both colors and symbols to indicate the test status, as follows:
 
-In this example, there were a total of 11 test cases, but one of them was not counted because it was marked Explicit. Note that it is shown as a gray circle in the tree. Of the remaining 10 tests, 5 were run successfully and 5 were ignored.
+Symbol | Test Status
+-------|------------
+[[images/Success.png]] | Passed
+[[images/Failure.png]] | Error or Failure
+[[images/Ignored.png]] | Warning or Ignored
+[[images/Skipped.png]] | Skipped
+[[images/Inconclusive.png]] | Inconclusive
 
-The symbols shown in the tree are actually files in the NUnit bin directory. These files are named Success.jpg, Failure.jpg and Ignored.jpg and may be modified or replaced by the user.
-
-**Note:** Beginning with NUnit 2.6, tests marked with the `IgnoreAttribtute` are shown in yellow immediately upon loading. Similarly, non-runnable tests (e.g.: wrong argument type) are shown in red at load time.
+**Note:** Tests marked with the `IgnoreAttribtute` are shown in yellow immediately upon loading. Similarly, non-runnable tests (e.g.: wrong argument type) are shown in red immediately, without waiting for the user to press Run.
 
 ### Progress Bar
 
@@ -33,6 +39,6 @@ The **Text Output** tab displays text output from the tests, potentially includi
 
 ## Mini-Gui
 
-Since the release of NUnit 2.4, an alternate "mini-gui" is also available. It may be selected from the View menu. In the following screenshot, the mini gui window has been positioned next to the Visual Studio IDE so that both windows can be seen.
+<img align="left" src="/TestCentric/testcentric-gui/wiki/images/minigui.png"/>
 
-IMAGE
+Since the release of NUnit 2.4, an alternate "mini-gui" is also available. It may be selected from the View menu. In the following screenshot, the mini gui window has been positioned next to the Visual Studio IDE so that both windows can be seen.
