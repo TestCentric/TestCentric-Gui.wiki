@@ -1,21 +1,26 @@
-## PAGE UNDER CONSTRUCTION
+## File Menu
 
-### File Menu</h3><hr>
-
-#### New Project...
+<!---#### New Project...
 Closes any open project, prompting the user to save it if it has been changed and then opens a
 FileSave dialog to allow selecting the name and location of the new project.
 
 #### Open Project...
 Closes any open project, prompting the user to save it if it has been changed and then opens a
-FileOpen dialog to allow selecting the name and location of an assembly, a test project or (if
-Visual Studio support is enabled) a Visual Studio project.
+FileOpen dialog to allow selecting the name and location of an assembly or a test project.--->
+
+#### Open...
+Closes any open files and then displays a FileOpen dialog to allow selecting the name and location
+of an assembly or supported project file.
 
 #### Close
-Closes any open project, prompting the user to save it if it has been changed.
+Closes any open files.
+<!---Closes any open project, prompting the user to save it if it has been changed.--->
 
+#### Add Test File...
+Displays a FileOpen dialog to allow selecting the name and location of an assembly or
+supported project file, which is then added to the currently open file set.
 
-#### Save
+<!---#### Save
 Saves the currently open project. Opens the Save As dialog if this is the first time the project
 is being saved.
 
@@ -24,7 +29,7 @@ Opens a FileSave dialog to allow specifying the name and location to which the p
 should be saved.
 
 #### Reload Project
-Completely reloads the current project by closing and re-opening it.
+Completely reloads the current project by closing and re-opening it.--->
 
 #### Reload Tests
 Reloads the tests, merging any changes into the tree.
@@ -34,15 +39,16 @@ Displays a list of runtime versions you may select in order to reload
 the tests using that runtime. This submenu is only present if you have
 more than one runtime version available.
 
-#### Recent Projects...
+#### Recent Files...
 Displays a list of recently opened projects and assemblies from which the user is able to select one for opening.
 
 #### Exit
 Closes and exits the application. If a test is running, the user is given the opportunity to
-cancel it and or to allow it to continue. If the open project has any pending changes, the user
-is given the opportunity to save it.
+cancel it and or to allow it to continue.
+<!---If the open project has any pending changes, the user
+is given the opportunity to save it--->
 
-### View Menu
+## View Menu
 
 #### Full Gui
 Displays the complete gui - as in prior versions of NUnit. This includes the
@@ -50,14 +56,6 @@ Displays the complete gui - as in prior versions of NUnit. This includes the
    
 #### Mini Gui
 Switches the display to the mini-gui, which consists of the tree display only.
-
-#### Result Tabs
-Displays a submenu that allows showing or hiding the tabs on the right hand side of the display.
-
-
- * Errors &amp; Failures, Tests Not Run, etc.
-
-   Selects the individual tabs to display.
 
 #### Tree
 Displays the Tree submenu.
@@ -71,61 +69,64 @@ Displays the Tree submenu.
 
    Expands the currently selected tree node.
 
-<h5>Collapse</h5>
-<p>Collapses the currently selected tree node.</p>
+ * **Collapse**
 
-<h5>Expand All</h5>
-<p>Expands all nodes of the tree.</p>
+   Collapses the currently selected tree node.
 
-<h5>Collapse All</h5>
-<p>Collapses all nodes in the tree to the root.</p>
+ * **Expand All**
 
-<h5>Hide Tests</h5>
-<p>Collapses all fixture nodes, hiding the test cases.</p>
+   Expands all nodes of the tree.
 
-<h5>Properties...</h5>
-<p>Displays the Properties Dialog for the currently selected test.</p>
-</blockquote>
+ * **Collapse All**
 
-<h4>GUI Font</h4>
-<p>Displays a submenu that allows changing the general font used by NUnit.</p>
+   Collapses all nodes in the tree to the root.
 
-<blockquote>
-<h5>Increase</h5>
-<p>Increases the size of the font.</p>
+ * **Hide Tests**
 
-<h5>Decrease</h5>
-<p>Decreases the size of the font.</p>
+   Collapses all fixture nodes, hiding the test cases.
 
-<h5>Change...</h5>
-<p>Displays the Font Change dialog.</p>
+### GUI Font
+Displays a submenu that allows changing the general font used by the GUI.
 
-<h5>Restore</h5>
-<p>Restores the default font.</p>
-</blockquote>
+ * **Increase**
 
-<h4>Fixed Font</h4>
-<p>Displays a submenu that allows changing the fixed font used to display
-console output from the tests.</p>
+   Increases the size of the font.
 
-<blockquote>
-<h5>Increase</h5>
-<p>Increases the size of the fixed font.</p>
+ * **Decrease**
 
-<h5>Decrease</h5>
-<p>Decreases the size of the fixed font.</p>
+   Decreases the size of the font.
 
-<h5>Restore</h5>
-<p>Restores the default fixed font.</p>
-</blockquote>
+ * **Change...**
 
-<h4>Assembly Details...</h4>
-<p>Displays information about loaded test assemblies.</p>
+   Displays the Font Change dialog.
 
-<h4>Status Bar</h4>
-<p>Displays or hides the status bar.</p>
+ * **Restore**
 
-<hr><h3>Project Menu</h3><hr>
+   Restores the default font.
+
+#### Fixed Font
+Displays a submenu that allows changing the fixed font used to display
+console output from the tests.
+
+ * **Increase**
+
+   Increases the size of the fixed font.</p>
+
+ * **Decrease**
+
+   Decreases the size of the fixed font.
+
+ * **Restore**
+
+   Restores the default fixed font.
+
+<!---<h4>Assembly Details...</h4>
+<p>Displays information about loaded test assemblies.</p>--->
+
+#### Status Bar
+Displays or hides the status bar.
+
+<!---<hr><h3>Project Menu</h3><hr>
 
 <h4>Configurations</h4>
 <p>Displays a submenu allowing selecting, adding or editing a configuration.
@@ -153,9 +154,9 @@ for each configuration specified in the VS project, creating new configurations 
 project if necessary.</p>
 
 <h4>Edit...</h4>
-<p>Opens the <a href="projectEditor.html">Project Editor</a>.</p>
+<p>Opens the <a href="projectEditor.html">Project Editor</a>.</p>--->
 
-<hr><h3>Test Menu</h3><hr>
+## Test Menu
 
 <h4>Run All</h4>
 <p>Runs all the tests.</p>
@@ -171,32 +172,38 @@ the Run button.</p>
 <h4>Stop Run</h4>
 <p>Stops the test run. This is the same function provided by the Stop button.</p>
 
-<hr><h3>Tools Menu</h3><hr>
+## Tools Menu
 
-<h4>Test Assemblies...</h4>
+#### Project Editor...
+Opens the NUnit project editor or an alternate editor configured by the user.
+
+<!---<h4>Test Assemblies...</h4>
 <p>Displays information about loaded test assemblies.</p>
 
-<h4>Save Results as XML...</h4>
-<p>Opens a FileSave Dialog for saving the test results as an XML file.</p>
+<h4>Save Results as XML...</h4>--->
+#### Save Test Results...
+Opens a FileSave Dialog for saving the test results as an nunit3-formatted XML file.
 
-<h4>Exception Details...</h4>
+<!---<h4>Exception Details...</h4>
 <p>Displays detailed information about the last exception.</p>
 
 <h4>Open Log Directory...</h4>
-<p>Opens the directory containing logs.</p>
+<p>Opens the directory containing logs.--->
 
-<h4>Settings...</h4>
-<p>Displays the <a href="settingsDialog.html">Settings Dialog</a>.</p>
+#### Extensions...
+Displays the [[Extensions Dialog]].
 
-<h4>Addins...</h4>
-<p>Displays the <a href="addinsDialog.html">Addins Dialog</a>.</p>
+#### Settings...
+Displays the [[Settings Dialog]].
 
-<hr><h3>Help Menu</h3><hr>
+## Help Menu
 
-<h4>NUnit Help</h4>
-<p>Displays the NUnit documentation, if installed. Otherwise, attempts to 
-connect to the NUnit web site.</p>
+#### TestCentric Help
+Displays the TestCentric documentation.
 
-<h4>About NUnit...</h4>
-<p>Displays info about your version of NUnit and a link to the nunit.org site.</p>
+#### NUnit Help
+Displays the NUnit documentation.
+
+#### About TestCentric...
+Displays info about your version of TestCentric.
 
