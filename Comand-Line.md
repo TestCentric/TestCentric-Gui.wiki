@@ -6,5 +6,5 @@ Option        | Action
 --------------|--------
 --noload      | Suppresses loading of the most recent assembly.
 --run         | Run the loaded tests immediately after startup.
---trace=LEVEL | Set internal trace level. Valid values are Off, Error, Warning, Info or Debug (Verbose).
+--trace=LEVEL | Set internal trace level. Valid values are Off, Error, Warning, Info or Debug. Verbose is a synonym for Debug.
 --help        | Display help informatoion listing the options.
