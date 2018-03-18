@@ -31,14 +31,16 @@ At the end of the test run, a summary of the results is displayed immediately be
 
 ### Result Tabs
 
-The tabs along the bottom of the display show the results of running a test. The **Errors and Failures** tab displays the error message and stack trace for both unexpected exceptions and assertion failures. Beginning with NUnit 2.5, source code for each stack location can be displayed in this tab - as is seen above - provided that the program was compiled with debug information.
+Three tabs along the bottom of the display show the results of running a test.
+
+The **Errors and Failures** tab displays the error message and stack trace for both unexpected exceptions and assertion failures. Either the raw stacktrace or actual source code for each stack location can be displayed in this tab, provided that the program was compiled with debug information.
 
 The **Tests Not Run** tab provides a list of all tests that were selected for running but were not run, together with the reason.
 
-The **Text Output** tab displays text output from the tests, potentially including console output, trace output and log output. The default display provides a single tab, but additional tabs may be created by the user to hold specific kinds of output. For more information on creating new tabs, see the documentation for the <a href="settingsDialog.html">Settings Dialog</a>.
+The **Text Output** tab displays text output from the tests in a format similar to that shown by the console runner, including labels for the tests if specified by the user in the settings dialog.
 
 ## Mini-Gui
 
 <img align="left" src="/TestCentric/testcentric-gui/wiki/images/minigui.png"/>
 
-Since the release of NUnit 2.4, an alternate "mini-gui" is also available. It may be selected from the View menu. In the following screenshot, the mini gui window has been positioned next to the Visual Studio IDE so that both windows can be seen.
+Since the release of NUnit 2.4, an alternate "mini-gui" is also available. It may be selected from the View menu. Only the Test Tree is shown in this view but information about each test is available by right-clicking on the test node.
