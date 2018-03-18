@@ -1,4 +1,4 @@
-## PAGE UNDER CONSTRUCTION
+## PAGE UNDER CONSTRUCTION - CHECK BACK LATER
 
 The Settings Dialog is displayed using the Tools | Settings menu item and allows the user to
 control some aspects of NUnit's operation. Beginning with NUnit 2.4.4, a tree-based dialog
