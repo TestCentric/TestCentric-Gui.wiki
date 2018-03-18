@@ -1,4 +1,4 @@
-## PAGE UNDER CONSTRUCTION
+## PAGE UNDER CONSTRUCTION - CHECK BACK LATER
 
 The Addins Dialog is displayed using the Tools | Addins menu item on the main
 menu. It lists all addins that have been found and loaded by NUnit.</p>
