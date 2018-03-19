@@ -1,8 +1,7 @@
 ## PAGE UNDER CONSTRUCTION - CHECK BACK LATER
 
 The Settings Dialog is displayed using the Tools | Settings menu item and allows the user to
-control some aspects of NUnit's operation. Beginning with NUnit 2.4.4, a tree-based dialog
-replaced the older tabbed format.</p>
+control some aspects of TestCentric's operation.
 
 <!-- Gui Settings - General -->
 
@@ -68,42 +67,6 @@ category selection.
 <p>If <b>Show Checkboxes</b> is checked, the tree includes checkboxes, which may
    be used to select multiple tests for running. This setting is also available
    in the <b>View | Tree</b> menu.</p>
-
-<h3>Test Structure</h3>
-
-<p>If <b>Automatic Namespace suites</b> is selected, tests will be
-   shown in a hierarchical listing based on namespaces. This is the
-   standard display as used in versions prior to NUnit 2.4.
-
-<p>If <b>Flat list of TestFixtures</b> is selected, tests will be
-   shown as a sequential list of fixtures.
-
-<!-- Gui Settings - Test Results -->
-
-<hr style="clear: both"><h3>Gui Settings - Test Results</h3><hr>
-
-<div class="screenshot-right">
-   <img src="/docs/img/testResultSettings.jpg"></div>
-
-<h3>Errors Tab</h3>
-
-<p>Check <b>Display Errors and Failures Tab</b> to display the
-<b>Errors and Failures</b> tab, which shows information about failing tests.
-
-<p>Check <b>Enable Failure ToolTips</b> to display the tip window over the
-Errors and Failures display and the stack trace. Clear it if you prefer not
-to see the tip window.</p>
-
-<p>Check <b>Enable Word Wrap</b> to turn on word wrapping
-in the Errors and Failures display. While you can select this item and the
-preceding one at the same time, they do not interact well, so you will
-normally choose one or the other.</p>
-
-<h3>Not Run Tab</h3>
-
-<p>Check <b>Display Tests Not Run Tab</b> to display the
-<b>Tests Not Run</b> tab, which shows information about tests that were
-skipped or ignored.
 
 <!-- Gui Settings - Text Output -->
 
@@ -273,36 +236,3 @@ in the system being tested.
    behalf. If <b>Set Principal Policy...</b> is checked, NUnit will call it
    using the <b>PrincipalPolicy</b> type selected in the list when it sets up
    each test <b>AppDomain</b>
-
-<!-- IDE Support Settings - Visual Studio -->
-
-<hr style="clear: both"><h3>IDE Support Settings - Visual Studio</h3><hr>
-
-<div class="screenshot-right">
-   <img src="/docs/img/visualStudioSettings.jpg"></div>
-
-<h3>Visual Studio</h3>
-
-<p>If <b>Enable Visual Studio Support</b> is checked, the user will be able to open Visual Studio projects
-and solutions and add Visual Studio projects to existing test projects.</p>
-
-<p>If <b>Use solution configs...</b> is checked, NUnit will make use of solution
-   configs when loading Visual Studio solutions. If it is unchecked, solution
-   configs are ignored and all project configs are included.
-
-<p>This setting is checked by default. Uncheck it if you want NUnit to load
-   solution files compatibly with version 2.5.
-
-<!-- Advanced Settings - Internal Trace -->
-
-<hr style="clear: both"><h3>Advanced Settings - Internal Trace</h3><hr>
-
-<div class="screenshot-right">
-   <img src="/docs/img/internalTraceSettings.jpg"></div>
-
-<h3>Internal Trace</h3>
-
-<p>The <b>Trace Level</b> dropdown controls the level of internal trace output.</p>
-
-<p><b>Log Directory</b> displays the path of the directory to which all internal
-   trace log files are saved.
