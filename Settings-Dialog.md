@@ -150,20 +150,6 @@ an automatic reload is initiated. This item is disabled on Windows 98 or ME.</p>
 <p>If <b>Re-run last tests run</b> is checked, tests are re-run whenever a Reload
    takes place.</p>
 
-<!-- Test Loader Settings - Runtime Selection -->
-
-<hr style="clear: both"><h3>Test Loader Settings - Runtime Selection</h3><hr>
-
-<div class="screenshot-right">
-   <img src="/docs/img/runtimeSelectionSettings.jpg"></div>
-
-<p>This page determines which runtime is used to load tests by default,
-   when no runtime has been specified by the user.
-
-<p>If <b>Select default runtime...</b> is checked, NUnit will examine each
-   test assembly and try to use the runtime for which it was built to load it.
-   If left unchecked, NUnit will use the current runtime to load the assembly.
-
 <!-- Test Loader Settings - Advanced -->
 
 <hr style="clear: both"><h3>Test Loader Settings - Advanced</h3><hr>
