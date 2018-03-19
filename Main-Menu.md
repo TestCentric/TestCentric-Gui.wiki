@@ -1,5 +1,7 @@
 ## File Menu
 
+<img align="right" src="/TestCentric/testcentric-gui/wiki/images/filemenu.png"/>
+
 <!---#### New Project...
 Closes any open project, prompting the user to save it if it has been changed and then opens a
 FileSave dialog to allow selecting the name and location of the new project.
@@ -49,6 +51,8 @@ cancel it and or to allow it to continue.
 is given the opportunity to save it--->
 
 ## View Menu
+
+<img align="right" src="/TestCentric/testcentric-gui/wiki/images/viewmenu.png"/>
 
 #### Full Gui
 Displays the complete gui - as in prior versions of NUnit. This includes the
@@ -126,37 +130,9 @@ console output from the tests.
 #### Status Bar
 Displays or hides the status bar.
 
-<!---<hr><h3>Project Menu</h3><hr>
+## Tests Menu
 
-<h4>Configurations</h4>
-<p>Displays a submenu allowing selecting, adding or editing a configuration.
-
-<blockquote>
-<h5>Debug, Release, etc.</h5>
-<p>Loads the specified configuration for testing.</p>
-
-<h5>Add...</h5>
-<p>Opens the Add Configuration Dialog, which allows entry of the name of the new
-configuration and specifying an existing configuration to use as a template.</p>
-
-<h5>Edit...</h5>
-<p>Opens the <a href="configEditor.html">Configuration Editor</a>.</p>
-</blockquote>
-
-<h4>Add Assembly...</h4>
-<p>Displays a FileOpen dialog to allow selecting an assembly to be added to the active
-configuration of the currently open project.</p>
-
-<h4>Add VS Project...</h4>
-<p>Only available if Visual Studio Support is enabled. Displays a FileOpen dialog to allows
-selecting a Visual Studio project to be added to the currently open project. Entries are added
-for each configuration specified in the VS project, creating new configurations in the test
-project if necessary.</p>
-
-<h4>Edit...</h4>
-<p>Opens the <a href="projectEditor.html">Project Editor</a>.</p>--->
-
-## Test Menu
+<img align="right" src="/TestCentric/testcentric-gui/wiki/images/testsmenu.png"/>
 
 <h4>Run All</h4>
 <p>Runs all the tests.</p>
@@ -173,6 +149,8 @@ the Run button.</p>
 <p>Stops the test run. This is the same function provided by the Stop button.</p>
 
 ## Tools Menu
+
+<img align="right" src="/TestCentric/testcentric-gui/wiki/images/toolsmenu.png"/>
 
 #### Project Editor...
 Opens the NUnit project editor or an alternate editor configured by the user.
@@ -197,6 +175,8 @@ Displays the [[Extensions Dialog]].
 Displays the [[Settings Dialog]].
 
 ## Help Menu
+
+<img align="right" src="/TestCentric/testcentric-gui/wiki/images/helpmenu.png"/>
 
 #### TestCentric Help
 Displays the TestCentric documentation.
