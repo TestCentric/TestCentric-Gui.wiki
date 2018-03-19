@@ -75,45 +75,6 @@ category selection.
 <div class="screenshot-right">
    <img src="/docs/img/textOutputSettings.jpg"></div>
 
-<h3>Select Tab</h3>
-
-<p>The <b>Select Tab</b> dropdown list is used to select one of the output tabs, for which
-settings are to be viewed or changed. It also contains entries that allow
-you to add a new tab or edit the list of tabs.
-
-<p>The <b>Restore Defaults</b> button is used to restore the default
-setting, which is a single tab labeled "Text Output." The default tab
-displays all types of output and includes a label for each test that
-displays text.
-
-<p>The <b>Title</b> text box is used to modify the title displayed
-for the selected output tab.
-
-<p><b>Enabled</b> is checked by default. If you uncheck it,
-the selected tab will be removed from the tab control. This allows you to temporarily
-suppress output to a tab without actually removing its definition.
-
-<h3>Content</h3>
-
-<p>The check boxes and combo boxes enable or disable a particular type of output
-on the selected output window. For each type, the display captures
-output produced while your test is running - either by the test
-itself or by the program you are testing.
-
-<h4>Standard Output</h4>
-<p>When checked, NUnit captures all output written to Console.Out.
-
-<h4>Error Output</h4>
-<p>When checked, NUnit captures all output written to Console.Error.
-
-<h4>Trace Output</h4>
-<p>When checked, NUnit captures all output written to Trace or Debug.
-
-<h4>Log Output</h4>
-<p>Use the combobox to select the output level. When set to any
-level other than <b>Off</b>, NUnit captures log4net output at or above
-that level.
-
 <h4>Test Case Labels</h4>
 
 <p>Select <b>On</b> to precede text in the output window with the name
@@ -170,11 +131,6 @@ a separate process is used for each test assembly.
    a multiple-assembly test run will use the same AppDomain. This was
    the standard behavior of NUnit prior to version 2.4 and is the
    default setting.
-
-<p>If <b>Merge tests across assemblies</b> is checked, the display of tests
-   will not be divided across assemblies. If automatic namespace suites are
-   used, they will be merged across all assemblies. This option is only
-   available when tests are run in the same appdomain.
 
 <!-- Test Loader Settings - Assembly Reload -->
 
