@@ -13,4 +13,4 @@
  * **[[Road Map]]**
  * **[[Team Members]]**
  * **[[GitHub Labels]]**
- * **[[Specifications]]**
+ * **[[Design Documents]]**
