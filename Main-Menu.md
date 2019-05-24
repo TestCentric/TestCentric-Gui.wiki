@@ -91,34 +91,6 @@ Displays the complete gui - as in prior versions of NUnit. This includes the
 #### Mini Gui
 Switches the display to the mini-gui, which consists of the tree display only.
 
-#### Tree
-Displays the Tree submenu.
-
- * **Show Checkboxes**
-
-   Turns the display of checkboxes in the tree on or off. The checkboxes may
-   be used to select multiple tests for running.
-   
- * **Expand**
-
-   Expands the currently selected tree node.
-
- * **Collapse**
-
-   Collapses the currently selected tree node.
-
- * **Expand All**
-
-   Expands all nodes of the tree.
-
- * **Collapse All**
-
-   Collapses all nodes in the tree to the root.
-
- * **Hide Tests**
-
-   Collapses all fixture nodes, hiding the test cases.
-
 ### GUI Font
 Displays a submenu that allows changing the general font used by the GUI.
 
@@ -181,9 +153,6 @@ the Run button.</p>
 ## Tools Menu
 
 <img align="right" src="/TestCentric/testcentric-gui/wiki/images/toolsmenu.png"/>
-
-#### Project Editor...
-Opens the NUnit project editor or an alternate editor configured by the user.
 
 <!---<h4>Test Assemblies...</h4>
 <p>Displays information about loaded test assemblies.</p>
