@@ -1,4 +1,4 @@
-**TestCentric is invoked from the command line as follows:
+**TestCentric** is invoked from the command line as follows:
 
 ```
 TESTCENTRIC [inputfiles] [options]
