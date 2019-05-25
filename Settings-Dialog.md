@@ -7,43 +7,41 @@ control some aspects of TestCentric's operation.
 
 <hr><h3>Gui Settings - General</h3><hr>
 
-<div class="screenshot-right">
-   <img src="/TestCentric/testcentric-gui/wiki/images/generalSettings.png"></div>
+<img src="/TestCentric/testcentric-gui/wiki/images/generalSettings.png">
 
-<h3>Gui Display</h3>
+### Gui Display
 
-<h4>Full Gui</h4>
-<p>Displays the complete gui - as in prior versions of NUnit. This includes the
-   test result tabs and the progress bar.</p>
+#### Full Gui
+Displays the complete gui - as in prior versions of NUnit. This includes the
+test result tabs and the progress bar.
 
-<h4>Mini Gui</h4>
-<p>Switches the display to the mini-gui, which consists of the tree display
-   only.</p>
-<h3>Recent Files</h3>
+#### Mini Gui
+Switches the display to the mini-gui, which consists of the tree display only.
 
-<p>The <b>List ... files in menu</b> TextBox allows the user to choose the number
+### Recent Files
+
+The **List ... files in menu** TextBox allows the user to choose the number
 of entries to display in the recent files list.
 
-<p>Normally, NUnit checks that project files still exist before
+Normally, NUnit checks that project files still exist before
 displaying them in the recent files list. This can cause long delays if the
 file is on a network connection that is no longer available. Unchecking
-<b>Check that files exist before listing</b> will avoid this delay, so
+**Check that files exist before listing** will avoid this delay, so
 long as the missing file is not actually selected.
 
-<p>If <b>Load most recent project at startup</b> is checked, the GUI will load the
+If **Load most recent project at startup** is checked, the GUI will load the
 last file opened unless it is run with a specific filename or with the
-<code>/noload</code> parameter.</p>
+`/noload` parameter.
 
 <!-- Gui Settings - Tree Display -->
 
-<hr style="clear: both"><h3>Gui Settings - Tree Display</h3><hr>
+<hr><h3>Gui Settings - Tree Display</h3><hr>
 
-<div class="screenshot-right">
-   <img src="/docs/img/treeDisplaySettings.jpg"></div>
+<img src="/TestCentric/testcentric-gui/wiki/images/treeDisplaySettings.png">
 
-<h3>Tree View</h3>
+### Tree View
 
-<p>The <b>Initial Display</b> list box allows selecting the degree of expansion of the tree when tests are loaded:</p>
+The **Initial Display** list box allows selecting the degree of expansion of the tree when tests are loaded:
 <blockquote>
 <p><b>Auto</b> - selects a setting based on the space available for the tree display.</p>
 <p><b>Expand</b> - expands all tests</p>
@@ -72,8 +70,7 @@ category selection.
 
 <hr style="clear: both"><h3>Gui Settings - Text Output</h3><hr>
 
-<div class="screenshot-right">
-   <img src="/docs/img/textOutputSettings.jpg"></div>
+<img src="/TestCentric/testcentric-gui/wiki/images/textOutputSettings.png">
 
 <h4>Test Case Labels</h4>
 
@@ -81,63 +78,11 @@ category selection.
 of the test that produced it. Select <b>All</b> to display a label for
 every test case, even those that produce no output.</p>
 
-<!-- Gui Settings - Project Editor -->
+<!-- Gui Settings - Assembly Reload -->
 
-<hr style="clear: both"><h3>Gui Settings - Project Editor</h3><hr>
+<hr style="clear: both"><h3>Gui Settings - Assembly Reload</h3><hr>
 
-<div class="screenshot-right">
-   <img src="/docs/img/projectEditorSettings.jpg"></div>
-
-<p>This page determines what editor is opened when you use the <b>Edit...</b>
-item on the <b>Project</b> menu.
-
-<p>If you select <b>Use NUnit Project Editor</b>, the NUnit project editor is used.
-
-<p>If you select <b>Use Program</b> and supply a valid executable path, the
-program you specify will be executed with the full path to the NUnit settings
-file as it's single argument.
-
-<!-- Test Loader Settings - Assembly Isolation -->
-
-<hr style="clear: both"><h3>Test Loader Settings - Assembly Isolation</h3><hr>
-
-<div class="screenshot-right">
-   <img src="/docs/img/testLoadSettings.jpg"></div>
-
-<h3>Default Process Model</h3>
-
-<p>These settings determine NUnit's default use of operating system
-processes and may be overridden by settings in the NUnit project.
-
-<p>If <b>Run tests directly in the NUnit process</b> is selected,
-all tests are run in a test domain in the same process as NUnit.
-This is the way previous versions of NUnit ran tests and is the
-default setting.
-
-<p>If <b>Run tests in a single separate process</b> is selected,
-a separate process is used for all tests.
-
-<p>If <b>Run tests in a separate process per Assembly </b> is selected,
-a separate process is used for each test assembly.
-
-<h3>Default Domain Usage</h3>
-
-<p>If <b>Use a separate AppDomain per Assembly</b> is selected, each assembly
-   in a multiple-assembly test run will be loaded in a separate AppDomain.
-   This setting is not available when <b>Run tests in a separate process
-   per Assembly</b> is selected above.
-
-<p>If <b>Use a single AppDomain for all tests</b> is selected, all assemblies in
-   a multiple-assembly test run will use the same AppDomain. This was
-   the standard behavior of NUnit prior to version 2.4 and is the
-   default setting.
-
-<!-- Test Loader Settings - Assembly Reload -->
-
-<hr style="clear: both"><h3>Test Loader Settings - Assembly Reload</h3><hr>
-
-<div class="screenshot-right">
-   <img src="/docs/img/assemblyReloadSettings.jpg"></div>
+<img src="/TestCentric/testcentric-gui/wiki/images/assemblyReloadSettings.png">
 
 <h3>Assembly Reload</h3>
 
@@ -150,12 +95,11 @@ an automatic reload is initiated. This item is disabled on Windows 98 or ME.</p>
 <p>If <b>Re-run last tests run</b> is checked, tests are re-run whenever a Reload
    takes place.</p>
 
-<!-- Test Loader Settings - Advanced -->
+<!-- Engine Settings - Advanced -->
 
-<hr style="clear: both"><h3>Test Loader Settings - Advanced</h3><hr>
+<hr style="clear: both"><h3>Engine Settings - Advanced</h3><hr>
 
-<div class="screenshot-right">
-   <img src="/docs/img/advancedSettings.jpg"></div>
+<img src="/TestCentric/testcentric-gui/wiki/images/advancedSettings.png">
 
 <h3>Shadow Copy</h3>
 
