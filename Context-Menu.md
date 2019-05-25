@@ -13,14 +13,12 @@ The context menu is displayed when one of the tree nodes is right-clicked.
 <h4>Show Checkboxes</h4>
 <p>Turns the display of checkboxes in the tree on or off. The checkboxes may
    be used to select multiple tests for running.</p>
-   
-<!---<h4>Load Fixture</h4>
-<p>Reloads only the currently selected fixture or namespace. The fixture,
-once loaded, remains in effect through any subsequent reloads. This generally
-results in substantial reduction in load time.</p>
 
-<h4>Clear Fixture</h4>
-<p>Reloads all the tests, clearing the currently loaded fixture.</p>--->
+#### Expand All
+
+#### Collapse All
+
+#### Hide Tests   
 
 <h4>Properties</h4>
 <p>Displays the <a href="testProperties.html">Test Properties</a> for the selected test node.</p>
