@@ -8,7 +8,7 @@ control some aspects of TestCentric's operation.
 <hr><h3>Gui Settings - General</h3><hr>
 
 <div class="screenshot-right">
-   <img src="/docs/img/generalSettings.jpg"></div>
+   <img src="/TestCentric/testcentric-gui/wiki/images/generalSettings.png"></div>
 
 <h3>Gui Display</h3>
 
@@ -21,7 +21,7 @@ control some aspects of TestCentric's operation.
    only.</p>
 <h3>Recent Files</h3>
 
-<p>The <b>Display ... files in list</b> TextBox allows the user to choose the number
+<p>The <b>List ... files in menu</b> TextBox allows the user to choose the number
 of entries to display in the recent files list.
 
 <p>Normally, NUnit checks that project files still exist before
