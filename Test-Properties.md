@@ -5,5 +5,4 @@ menu or the Properties item on the context menu. It shows information about the 
 has been run - about the results. The dialog contains a "pin" button in the upper right corner,
 which causes it to remain open as the user clicks on different tests.</p>
 
-<div class="screenshot-left">
-   <img src="/docs/img/testProperties.jpg"></div>
+<img src="/TestCentric/testcentric-gui/wiki/images/testPropertiesDialog.png">
