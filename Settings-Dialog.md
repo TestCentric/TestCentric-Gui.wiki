@@ -1,5 +1,3 @@
-## PAGE UNDER CONSTRUCTION - CHECK BACK LATER
-
 The Settings Dialog is displayed using the Tools | Settings menu item and allows the user to
 control some aspects of TestCentric's operation.
 
@@ -96,14 +94,19 @@ necessary, just as for the `On` setting.
 
 ### Assembly Reload
 
-If <b>Reload before each test run</b> is checked, a reload will occur whenever the run button is
-pressed whether the assemblies appear to have changed or not.</p>
+#### Reload before each test run
+If this is checked, a reload will occur whenever the run button is
+pressed whether the assemblies appear to have changed or not.
 
-<p>If <b>Reload when test assembly changes</b> is checked, assemblies are watched for any change and
-an automatic reload is initiated. This item is disabled on Windows 98 or ME.</p>
+#### Reload when test assembly changes
+If this is checked, assemblies are watched for any change and
+an automatic reload is initiated.
 
-<p>If <b>Re-run last tests run</b> is checked, tests are re-run whenever a Reload
-   takes place.</p>
+#### Re-run last tests run
+If this is checked, tests are re-run whenever a Reload takes place.
+
+#### Clear results when reloading
+If this is checked, any test results are cleared from the tree whenever a Reload takes place.
 
 <!-- Engine Settings - Advanced -->
 
@@ -111,24 +114,27 @@ an automatic reload is initiated. This item is disabled on Windows 98 or ME.</p>
 
 <img src="/TestCentric/testcentric-gui/wiki/images/advancedSettings.png">
 
-<h3>Shadow Copy</h3>
+### Agent Limit
+Normally, when running tests in separate processes, they are all run in parallel.
+If the checkbox is checked and the limit is set to a positive value, no more than
+the specified number of processes will be active at one time.
 
-<p>NUnit normally uses .Net shadow-copying in order to allow you to edit
+### Shadow Copy
+NUnit normally uses .Net shadow-copying in order to allow you to edit
 and recompile assemblies while it is running. Uncheck this box to disable
-shadow-copy only if you have a particular problem that requires it.</p>
+shadow-copy only if you have a particular problem that requires it.
 
-<p><b>Note:</b> If you are tempted to disable shadow copy in order to access
+**Note:** If you are tempted to disable shadow copy in order to access
 files in the same directory as your assembly, you should be aware that there
-are alternatives. Consider using the Assembly.Codebase property rather than
-Assembly.Location.
+are alternatives. Consider using the `TestContext.TestDirectory` to determine
+the directory that contains your test assembly.
 
-<h3>Principal Policy</h3>
-
-<p>Because NUnit access current thread's <b>Principal</b> before running tests,
-it is not possible to effectively call <b>SetPrincipalPolicy()</b> in a test or
+### Principal Policy
+Because NUnit access current thread's **Principal** before running tests,
+it is not possible to effectively call `SetPrincipalPolicy()` in a test or
 in the system being tested.
 
-<p>To remedy this problem, NUnit can call<b>SetPrincipalPolicy()</b> on your
-   behalf. If <b>Set Principal Policy...</b> is checked, NUnit will call it
-   using the <b>PrincipalPolicy</b> type selected in the list when it sets up
-   each test <b>AppDomain</b>
+To remedy this problem, NUnit can call `SetPrincipalPolicy()` on your
+behalf. If **Set Principal Policy...** is checked, NUnit will call it
+using the `PrincipalPolicy` type selected in the list when it sets up
+each test **AppDomain**.
