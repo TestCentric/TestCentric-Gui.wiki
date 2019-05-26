@@ -1,5 +1,3 @@
-## PAGE UNDER CONSTRUCTION - CHECK BACK LATER
-
 The Extensions Dialog is displayed using the Tools | Extensions menu item on the main
 menu. It lists all extension points present in the NUnit engine together with any
 extensions that have been found and loaded.
@@ -21,38 +19,12 @@ its general purpose.
 This section lists all extensions currently installed at the selected extension point
 in the first list. The name of the extension is usually the full name of the class that
 implements it, but may be different in certain cases. The status of an extension may be
-any of the following:
-* **Unknown**
-* **Enabled**
-* **Disabled**
-* **Loaded**
-* **Error**
+**Enabled** or **Disabled**.
 
 #### Description
+If the author of an extension has provided a description, it is
+shown here when the extension is selected.
 
 #### Properties
-<h3>Addin</h3>
-
-<p>This column lists the name of the addin, as defined by its author.
-
-<h3>Status</h3>
-
-<p>This column shows the status of each addin. Possible values are
-<ul>
-<li>Unknown
-<li>Enabled
-<li>Disabled
-<li>Loaded
-<li>Error
-</ul>
-
-<h3>Description</h3>
-
-<p>If the author of an addin has provided a description, it is
-shown here when the addin is selected.
-
-<h3>Message</h3>
-
-<p>If the addin failed to load, its status will be shown as Error
-and any error message displayed here when that addin is selected.
-
+If the selected extension defines any properties, their
+names and values are listed here.
