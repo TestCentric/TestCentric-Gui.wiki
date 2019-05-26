@@ -41,4 +41,4 @@ The **Text Output** tab displays text output from the tests in a format similar 
 
 <img align="left" src="/TestCentric/testcentric-gui/wiki/images/minigui.png"/>
 
-Since the release of NUnit 2.4, an alternate "mini-gui" is also available. It may be selected from the View menu. Only the Test Tree is shown in this view but information about each test is available by right-clicking on the test node.
+An alternate "mini-gui" is also available. It may be selected from the View menu. Only the Test Tree is shown in this view but information about each test is available by right-clicking on the test node.
