@@ -3,8 +3,7 @@
 The Addins Dialog is displayed using the Tools | Addins menu item on the main
 menu. It lists all addins that have been found and loaded by NUnit.</p>
 
-<div class="screenshot-right">
-   <img src="/docs/img/addinsDialog.jpg"></div>
+<img src="/TestCentric/testcentric-gui/wiki/images/extensionsDialog.png">
 
 <h3>Addin</h3>
 
