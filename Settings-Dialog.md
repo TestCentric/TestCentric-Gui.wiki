@@ -66,7 +66,7 @@ and restores it when the project is next opened. The information saved includes 
 branches of the tree are expanded, the selected node, any checked nodes and any
 category selection.
 
-#### Show Checkboxes
+#### Display a checkbox next to each tree item
 If this is checked, the tree includes checkboxes, which may
 be used to select multiple tests for running. This setting is also available
 in the **View | Tree** menu.
@@ -77,11 +77,16 @@ in the **View | Tree** menu.
 
 <img src="/TestCentric/testcentric-gui/wiki/images/textOutputSettings.png">
 
-<h4>Test Case Labels</h4>
+### Test Case Labels
 
-<p>Select <b>On</b> to precede text in the output window with the name
-of the test that produced it. Select <b>All</b> to display a label for
-every test case, even those that produce no output.</p>
+The selected setting controls the display of labels for each test in the output window.
+* **On** - All text in the output window is preceded with the name
+of the test that produced it. If tests running in parallel produce output, the label is
+redisplayed as often as necessary.
+* **Before** - Displays a label for every test case when it begins, irrespective of whether
+any output is produced. In case any output __is__ produced, the label is repeated as
+necessary, just as for the `On` setting.
+* **Off** - No labels are displayed with the text output.
 
 <!-- Gui Settings - Assembly Reload -->
 
@@ -89,9 +94,9 @@ every test case, even those that produce no output.</p>
 
 <img src="/TestCentric/testcentric-gui/wiki/images/assemblyReloadSettings.png">
 
-<h3>Assembly Reload</h3>
+### Assembly Reload
 
-<p>If <b>Reload before each test run</b> is checked, a reload will occur whenever the run button is
+If <b>Reload before each test run</b> is checked, a reload will occur whenever the run button is
 pressed whether the assemblies appear to have changed or not.</p>
 
 <p>If <b>Reload when test assembly changes</b> is checked, assemblies are watched for any change and
