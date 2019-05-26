@@ -28,5 +28,46 @@ part is potentially user-extensible, so a complete list is not possible.
 
 
 ### Test Details
+This section is present for every test.
+
+#### Test Type
+The type of test, such as Test Case, Test Fixture, etc.
+
+#### Full Name
+The full name of the test.
+
+#### Description
+Any description provided by the definition of the test.
+
+#### Categories
+A list of categories applied to the test
+
+#### Test Count
+The number of test cases included in this test
+
+#### Should Run?
+Yes if the test should be executed, otherwise No
+
+#### Reason
+The reason given for not executing the test, if present
+
+#### Properties
+A list of properties defined for this test
+
+#### Display hidden properties
+Check this box to cause any hidden (internal) properties to be included in the list of properties.
 
 ### Results
+This section only appears if the test was actually executed.
+
+#### Execution Time
+The time in seconds that it took for the test to run.
+
+#### Assert Count
+The number of assertions executed by the test.
+
+#### Message
+The failure or other message issued by the test
+
+#### Stack
+Stack trace, if present.
