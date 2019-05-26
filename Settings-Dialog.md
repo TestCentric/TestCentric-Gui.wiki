@@ -5,7 +5,7 @@ control some aspects of TestCentric's operation.
 
 <!-- Gui Settings - General -->
 
-<hr><h3>Gui Settings - General</h3><hr>
+<hr><h2>Gui Settings - General</h2><hr>
 
 <img src="/TestCentric/testcentric-gui/wiki/images/generalSettings.png">
 
@@ -20,55 +20,60 @@ Switches the display to the mini-gui, which consists of the tree display only.
 
 ### Recent Files
 
-The **List ... files in menu** TextBox allows the user to choose the number
-of entries to display in the recent files list.
+#### List ... files in menu
+This is an UpDown Counter, which allows the user to choose the maximum number
+of entries to be shown in the recent files list.
 
-Normally, NUnit checks that project files still exist before
+#### Check that files exist before listing
+Normally, TestCentric checks that files still exist before
 displaying them in the recent files list. This can cause long delays if the
 file is on a network connection that is no longer available. Unchecking
-**Check that files exist before listing** will avoid this delay, so
-long as the missing file is not actually selected.
+this box will avoid the delay, so long as the missing file is not actually selected.
 
-If **Load most recent project at startup** is checked, the GUI will load the
+#### Load most recent project at startup
+If this is checked, the GUI will load the
 last file opened unless it is run with a specific filename or with the
 `/noload` parameter.
 
 <!-- Gui Settings - Tree Display -->
 
-<hr><h3>Gui Settings - Tree Display</h3><hr>
+<hr><h2>Gui Settings - Tree Display</h2><hr>
 
 <img src="/TestCentric/testcentric-gui/wiki/images/treeDisplaySettings.png">
 
 ### Tree View
 
-The **Initial Display** list box allows selecting the degree of expansion of the tree when tests are loaded:
-<blockquote>
-<p><b>Auto</b> - selects a setting based on the space available for the tree display.</p>
-<p><b>Expand</b> - expands all tests</p>
-<p><b>Collapse</b> - collapses all tests</p>
-<p><b>Hide Tests</b> - expands all suites except for the fixtures themselves.</p>
-</blockquote>
+#### Initial Display
+This list box allows selecting the degree of expansion of the tree when tests are first loaded:
+* **Auto** - selects a setting based on the space available for the tree display.
+* **Expand** - expands all tests.
+* **Collapse** - collapses all tests.
+* **Hide Tests** - expands all suites except for the fixtures themselves.
 
-<p>NUnit provides four sets of <b>Tree Images</b>, which are used to mark tests in
+#### Tree Images
+TestCentric provides four sets of <b>Tree Images</b>, which are used to mark tests in
 the gui as passing, failing, etc. Use the list box to select the preferred set.
 A preview of the selected set is displayed.
 
-<p>If <b>Clear results when reloading</b> is checked, an automatic or manual reload will reinitialize all
+#### Clear results when reloading
+If this is checked, an automatic or manual reload will reinitialize all
 test nodes in the tree (grey display) - if it is not checked, result information for tests that do
-not seem to have changed will be retained.</p>
+not seem to have changed will be retained.
 
-<p>If <b>Save visual state of each project</b> is checked, NUnit saves the state of the tree
+#### Save visual state of each project
+If this is checked, TestCentric saves the state of the tree
 and restores it when the project is next opened. The information saved includes which
 branches of the tree are expanded, the selected node, any checked nodes and any
 category selection.
 
-<p>If <b>Show Checkboxes</b> is checked, the tree includes checkboxes, which may
-   be used to select multiple tests for running. This setting is also available
-   in the <b>View | Tree</b> menu.</p>
+#### Show Checkboxes
+If this is checked, the tree includes checkboxes, which may
+be used to select multiple tests for running. This setting is also available
+in the **View | Tree** menu.
 
 <!-- Gui Settings - Text Output -->
 
-<hr style="clear: both"><h3>Gui Settings - Text Output</h3><hr>
+<hr><h2>Gui Settings - Text Output</h2><hr>
 
 <img src="/TestCentric/testcentric-gui/wiki/images/textOutputSettings.png">
 
@@ -80,7 +85,7 @@ every test case, even those that produce no output.</p>
 
 <!-- Gui Settings - Assembly Reload -->
 
-<hr style="clear: both"><h3>Gui Settings - Assembly Reload</h3><hr>
+<hr><h2>Gui Settings - Assembly Reload</h2><hr>
 
 <img src="/TestCentric/testcentric-gui/wiki/images/assemblyReloadSettings.png">
 
@@ -97,7 +102,7 @@ an automatic reload is initiated. This item is disabled on Windows 98 or ME.</p>
 
 <!-- Engine Settings - Advanced -->
 
-<hr style="clear: both"><h3>Engine Settings - Advanced</h3><hr>
+<hr><h2>Engine Settings - Advanced</h2><hr>
 
 <img src="/TestCentric/testcentric-gui/wiki/images/advancedSettings.png">
 
