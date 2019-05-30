@@ -1,6 +1,7 @@
 ### User Documentation
 
  * **[[TestCentric Runner]]**
+   * **[[Release Notes]]
    * **[[Comand-Line]]**
    * **[[Main Menu]]**
    * **[[Context Menu]]**
