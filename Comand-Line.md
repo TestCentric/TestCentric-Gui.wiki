@@ -18,9 +18,14 @@ If **TestCentric** is started without any files specified, it automatically load
 
 ### Options Supported
 
-Option        | Action
---------------|--------
---noload      | Suppress loading of the most recent test file.
---run         | Automatically run the loaded tests.
---trace=LEVEL | Set internal trace level. Valid values are Off, Error, Warning, Info or Debug. Verbose is a synonym for Debug.
+Option            | Action
+------------------|--------
+--noload          | Suppress loading of the most recent test file.
+--run             | Automatically run the loaded tests.
+--process=PROCESS | PROCESS isolation for test assemblies. Values: `Single`, `Separate`, `Multiple`. If not specified, defaults to `Separate` for a single assembly or `Multiple` for more than one.
+--inprocess       | Synonym for `--process:Single`
+--domain=DOMAIN   | DOMAIN isolation for test assemblies. Values: `None`, `Single`, `Multiple`. If not specified, defaults to `Single` for a single assembly or `Multiple` for more than one.
+--x86             | Run tests in an X86 process on 64-bit systems.
+--agents=NUMBER   | Specify the maximum NUMBER of test assembly agents to run at one time. If not specified, there is no limit.
+--trace=LEVEL | Set internal trace level. Valid values are `Off`, `Error`, `Warning`, `Info` or `Debug`. `Verbose` is a synonym for `Debug`.
 --help        | Display the help message and exit.
