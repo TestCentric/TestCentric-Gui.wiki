@@ -8,9 +8,9 @@ Now retired, Charlie continues to work on software projects like this one, condu
 
 <div align="center">
 <a href="http://github.com/CharliePoole">
-  <img src="/TestCentric/testcentric-gui/images/github.svg" title="Charlie Poole - GitHub" height=30 /></a>
+  <img src="/TestCentric/testcentric-gui/wiki/images/github.svg" title="Charlie Poole - GitHub" height=30 /></a>
 <a href="http://twitter.com/CharliePoole">
-  <img src="/TestCentric/testcentric-gui/images/twitter.svg" title="Charlie Poole - Twitter" height=30 /></a>
+  <img src="/TestCentric/testcentric-gui/wiki/images/twitter.svg" title="Charlie Poole - Twitter" height=30 /></a>
 </div>
 
 ## Mikkel Nylander Bundgaard
