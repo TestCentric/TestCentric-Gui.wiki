@@ -7,8 +7,10 @@ The name "TestCentric" comes from the notion of **Test-Centric Development**, an
 Now retired, Charlie continues to work on software projects like this one, conduct workshops and accept occasional short-term coaching jobs. See more at Charlie's <a href="http://charliepoole.org">website</a> or his blog, <a href="http://charliepoole.org/blog">It's the Tests</a>.
 
 <div align="center">
-<a href="http://github.com/CharliePoole"><img src="../images/github.svg" title="Charlie Poole - GitHub" height=30 /></a>
-<a href="http://twitter.com/CharliePoole"><img src="../images/twitter.svg" title="Charlie Poole - Twitter" height=30 /></a>
+<a href="http://github.com/CharliePoole">
+  <img src="/TestCentric/testcentric-gui/images/github.svg" title="Charlie Poole - GitHub" height=30 /></a>
+<a href="http://twitter.com/CharliePoole">
+  <img src="/TestCentric/testcentric-gui/images/twitter.svg" title="Charlie Poole - Twitter" height=30 /></a>
 </div>
 
 ## Mikkel Nylander Bundgaard
