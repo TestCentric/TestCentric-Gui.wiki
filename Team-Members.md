@@ -27,5 +27,5 @@ He went from being a heavy user of the NUnit framework to being one of the contr
 
 <div align="center">
 <a href="https://www.linkedin.com/in/stefano-nuzzo-443677b0/">
-  <img src="/TestCentric/testcentric-gui/wiki/images/linkedin.svg" title="Charlie Poole - GitHub" height=30 /></a>
+  <img src="/TestCentric/testcentric-gui/wiki/images/linkedin.svg" title="Stefano Nuzzo - Linkedin" height=30 /></a>
 </div>
