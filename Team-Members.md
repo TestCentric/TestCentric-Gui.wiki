@@ -19,9 +19,11 @@ Now retired, Charlie continues to work on software projects like this one, condu
 
 ## Robert Snyder
 
+Robert is a full time senior developer and in his spare time likes to contribute his time to open source projects or to help out people in their quest to be better developers. He has been a professional programmer since August 2011. During this time he has worked primarily in back-end programs for point-of-sale systems, survey platforms, IoT projects and many micro-services. Starting in 2019 he started streaming on twitch with some of his programming with the idea of working on other peoples projects with them and showing them the benefits of using tests and trying a test-first design. He is a father of 2 children and been married since March 2007. With the love and support of his family he has been able to pursue his passion for computer programming leaving after being let go from the construction industry back in December of 2009 during the recession. 
+
 ## Stefano Nuzzo
 
-Stefano is a certified tester, after a short career as developer he landed in software quality assurance and he didn't move since then. He is corrently working as software quality engineer in a big company in Austria.
+Stefano is a certified tester, after a short career as developer he landed in software quality assurance and he didn't move since then. He is currently working as software quality engineer in a big company in Austria.
 
 He went from being a heavy user of the NUnit framework to being one of the contributors of **TestCentric** after Hacktoberfest 2019.
 
