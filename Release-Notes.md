@@ -1,3 +1,161 @@
+### TestCentric Runner for NUnit 1.3.0 - February 23, 2019
+
+#### General
+
+ * A NuGet package is now available on nuget.org. While we continue to
+   recommend use of the chocolatey.org package for most developers, because
+   it provides a central installation point for use with all projects, a
+   number of users requested a nuget package as well.
+
+   NOTE: Whichever installation package you use, you should install any
+   needed extensions using the same package source.
+
+#### GUI
+
+ * The runtime selection menu is now disabled when tests are being run in
+   process, since no other runtime is available within the GUI process.
+
+#### Engine
+
+ * The UserSettings service is no longer part of the engine but is handled
+   directly in the GUI. This is not considered a breaking change, since
+   the engine is not yet released separately from the GUI.
+
+ * A new PackageSettings service has been added to the engine. Its job
+   is to analyze all packages, examine assemblies and set default
+   parameters for executing them.
+
+ * A pair of agents are provided for .NET 4.0 in addition to the existing
+   .NET 2.0 agents. In addition, the engine is now built for both runtimes
+   and agents use the appropriate version. The GUI itself uses the 4.0 engine.
+
+#### Issues Resolved
+
+ * 457 Remove UserSettings from the engine
+ * 466 Update Copyright headers in all files
+ * 475 Engine Tests will only run in process under GUI
+ * 476 Eliminate use of Mono.Cecil from engine core assembly
+ * 479 Refactor RuntimeFramework to eliminate unneeded selection options
+ * 480 Determine versions of .NET Core we want to support.
+ * 483 Disable Runtime menu when running in process
+ * 487 Determine supported platforms for the engine.
+ * 488 Integrate engine build output
+ * 489 Run tests for .NET Core
+ * 499 Engine Tests don't run under .NET Core 2.1
+ * 502 Create new Service to manage PackageSettings
+ * 505 Reorganize output to allow agents for various runtimes and both 32-bit and 64-bit execution
+ * 513 Modify logic of TestAgency to initiate correct agents
+ * 514 Upgrade engine to target .NET 4.0
+ * 517 Net40 engine.core build
+ * 518 Create agent process executable for .NET Framework 4.0 and higher
+ * 522 Update nuget and chocolatey packages
+ * 523 Create a nuget package for the GUI
+ * 528 Chocolatey package should use TestCentric icon
+ * 526 Update nuget package
+ * 531 Create tasks in build script for publishing packages
+
+### TestCentric Runner for NUnit 1.2.0 - December 17, 2019
+
+This release is primarily marked by the elimination of our 
+dependency on the NUnit Engine in preparation for moving
+forward with features that require engine changes.
+
+#### GUI
+
+ * Inprocess test execution has been deprecated
+
+#### Experimental GUI
+
+ * The GUI font may be changed from the View menu
+
+ * One or more files may be added to those open
+
+ * Rerun on Change has been implemented
+
+#### Engine
+
+ * We now use the TestCentric Engine, Version 0.1, replacing the NUnit Engine. 
+ The new engine is based on the NUnit 3.11 engine, with modifications.
+
+ * Engine recognizes and runs assemblies that target .NET Framework 4.6 and up.
+
+ * Engine now recognizes .NET Core assemblies and gives an error message
+ if the user attempts to open one.
+
+ * The RecentFilesService is no longer available.
+
+#### Issues Resolved
+
+ * 215 Experimental GUI: Allow setting the gui font
+ * 217 Experimental GUI: Add files to those already open
+ * 233 Experimental GUI: Rerun on Change
+ * 426 Switch to use of separate TestCentric Engine build
+ * 445 Better error message when attempting to load .NET Core assemblies
+ * 447 FIXED: Engine will not recognize .NET Framework versions beyond 4.5
+ * 449 FIXED: GUI window doesn't retain size between runs
+ * 454 Deprecate in-process execution
+ * 455 Remove RecentFilesService from engine
+ * 456 Rename engine to testcentric engine
+ * 461 Convert all projects to use Package References
+ * 470 Remove deprecated "Single" option for ProcessModel
+ * 473 Establish Initial Version for TestCentric engine
+
+### TestCentric Runner for NUnit 1.1.0 - November 9, 2019
+
+#### General
+
+This release includes new features beyond the 1.0 release, together with some bug fixes.
+
+#### Features
+ * The configuration to be loaded may be specified in the GUI.
+ * A new dialog allows setting parameters for the test run.
+ * Test Results may be saved in any format for which an extension has been installed.
+ * Additional test label options are supported.
+ * The GUI uses a custom build of the latest version of the NUnit engine.
+ * Includes version 0.16 of the experimental GUI.
+
+#### Issues Resolved
+
+ *   4 Save test results in alternative formats
+ *  77 Setting up test parameters from gui
+ * 193 Experimental GUI: Passing parameters from GUI to Tests
+ * 216 Experimental GUI: Set project configuration to use
+ * 275 Add --debug-agent option to the TestCentric GUI
+ * 276 Deprecate old nunit-gui application on Chocolatey
+ * 315 Reorganize Settings
+ * 340 FIXED: Unable to run selected NUnit V2 tests
+ * 347 Add TextOutput labelling of final test result
+ * 372 Add command line option for specifying results file location
+ * 394 Update engine
+ * 395 Display version and path of loaded extensions
+ * 397 Fix unhandled NullReferenceException thrown when test fails with Assert.Fail()
+ * 399 Show the test assembly name in the main view's title bar.
+ * 402 Set Project Configuration to use
+ * 406 FIXED: Appveyor rebuild causes error
+ * 412 Update link to Chocolatey package
+ * 414 FIXED: Testcentric.exe needs icon
+ * 415 Better installation documentation
+ * 424 Use common dialog for extensions
+ * 427 Ensure that agent exes are copied as part of building the project
+ * 430 FIXED: Index out of range exception when adding a test file
+ * 432 FIXED: TestParametersDialog enables Remove and Edit on startup
+
+### TestCentric Runner for NUnit 1.0.1 - August 15, 2019
+
+#### General
+
+This release fixes a critical error discovered after the release of 1.0.0.
+
+#### Features
+
+ * Includes version 0.15.1 of the experimental GUI
+
+#### Issues Resolved
+
+ * 325 Deploy development builds automatically
+ * 380 Automate testing of packages
+ * 388 FIXED: NUnit process with multiple assemblies will not load
+
 ### TestCentric Runner for NUnit 1.0.0 - July 27, 2019
 
 #### General
