@@ -1,3 +1,70 @@
+### TestCentric Runner for NUnit 1.4.0 - April 30, 2020
+
+This release introduces execution of .NET Core tests along with .NET Framework and 
+adds several other smaller features.
+
+#### GUI
+
+ * The NUnit Project Editor may now be launched from the GUI. A Settings page
+   has been added to allow specifying an alternate editor.
+
+ * The Runtime menu allows overriding the version of .NET Framework or .NET 
+   Core to be used, provided that the version used is compatible with all
+   loaded assemblies.
+
+ * The project configuration (e.g. Debug or Release) may be set individually
+   for each loaded project, through the GUI test tree context menu.
+
+ * Package settings are now displayed in the Test Properties Dialog for tests
+   that correspond to a package.
+
+#### Engine
+
+ * Tests targeting .NET Core 1.1 through 3.1 may now be executed in the GUI.
+   The GUI can simulataneously load .NET Framework and .NET Core test assemblies.
+
+ * .NET Core tests communicate with the GUI using TCP. .NET Framework tests
+   continue to use remoting.
+
+#### Issues Resolved
+
+ * 218 Support editing projects through the project editor
+ * 453 Execute tests under .NET Core
+ * 478 Review and update engine creation logic
+ * 484 Recognize .NET Core as available and display in GUI runtime menu.
+ * 508 Create agent process executable for .NET Core 2.1.
+ * 512 Create transport protocol for use with .NET Core agents.
+ * 565 Create agent process executable for .NET Core 3.1
+ * 568 Run .NET Core 1.x tests under 2.1 or higher agent
+ * 570 Support project configs
+ * 572 Display Package Settings in TestPropertiesDialog
+
+### TestCentric Runner for NUnit 1.3.3 - April 17, 2020
+
+This release corrects a critical issue whereby engine extensions were no longer
+being recognized by the GUI. Additional package testing, including use of
+extensions, has been added to prevent regressions.
+
+#### Issues Resolved
+
+ * 551 Automate Release Process
+ * 558 ReportPortal addins to TestCentric
+ * 560 Support the NUnit engine API
+ * 562 Expanded package testing prior to release
+ 
+### TestCentric Runner for NUnit 1.3.2 - March 15, 2020
+
+This release corrects a new bug found in the 1.3.0 release and makes a
+number of improvements in the automation of the release process.
+
+#### Issues Resolved
+
+ * 428 Update assemblyinfo automatically
+ * 525 Create a nuget organization for TestCentric
+ * 534 Automate packaging and deployment
+ * 540 Support for unattended execution of the GUI
+ * 542 FIXED: Default process model for 32 bit v1.3.1
+
 ### TestCentric Runner for NUnit 1.3.1 - March 6, 2020
 
 This release corrects a critical problem in the 1.3.0 release. None of the
