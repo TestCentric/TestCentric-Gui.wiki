@@ -4,4 +4,4 @@
  * **[[Team Members]]**
  * **[[GitHub Labels]]**
  * **[[Design Documents]]**
- * **[[Creating a New Release]]**
+ * **[[How to Create a New TestCentric GUI Release]]**
