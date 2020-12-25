@@ -1,3 +1,3 @@
-The user documentation for the TestCentric GUI has been moved to [our website](https://test-centric.org). You may view it at https://test-centric.org/testcentric-gui/docs/.
+This wiki is used to maintain information for use of the developers of the TestCentric GUI.
 
-For now, we are continuing to maintain some developer information here.
+The actual user documentation may be found on [our website](https://test-centric.org).
