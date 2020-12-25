@@ -1,7 +1,9 @@
 ### Developer Info
 
- * **[[Road Map]]**
  * **[[Team Members]]**
- * **[[GitHub Issue Labels]]**
- * **[[Design Documents]]**
- * **[[How to Create a New TestCentric GUI Release]]**
+ * **Planning**
+   - **[[Road Map]]**
+   - **[[Design Documents]]**
+ * **Process**
+   - **[[GitHub Issue Labels]]**
+   - **[[How to Create a New TestCentric GUI Release]]**
