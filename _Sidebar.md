@@ -2,6 +2,6 @@
 
  * **[[Road Map]]**
  * **[[Team Members]]**
- * **[[GitHub Labels]]**
+ * **[[GitHub Issue Labels]]**
  * **[[Design Documents]]**
  * **[[How to Create a New TestCentric GUI Release]]**
