@@ -1,7 +1,7 @@
 This page describes how we create a release, starting at the
 point where all issues to be included in the release,
-have been closed and the code merged to 'main'. The current
-code in 'main' serves as the basis for the release.
+have been closed and the code merged to `main`. The current
+code in `main` serves as the basis for the release.
 
 ## Milestone
 
@@ -51,19 +51,19 @@ far worked for us.
    have been added at this point. If necessary, repeat steps 2 through 4
    on the release branch until everything is correct.
 
-5. At a final step before merging the release branch into main, you may
+5. At a final step before merging the release branch into `main`, you may
    edit the draft release text in any way you like. This is sometimes
    simpler than changing the milestone text.
 
 ## Production Release
 
 6. Create a PR for the release branch and wait for the CI build to
-   complete. Merge the PR into main. This will trigger a build on
-   main and produce a `dev` release on MyGet. Main now has all the
+   complete. Merge the PR into `main`. This will trigger a build on
+   `main` and produce a `dev` release on MyGet. `main` now has all the
    changes from the release branch.
 
 7. Go to the draft release on GitHub and click Publish. This will
-   tag the release on main and trigger a final production build.
+   tag the release on `main` and trigger a final production build.
 
 8. The production build uploads all packages to NuGet and Chocolatey
    and adds them as assets on the GitHub release. The milestone is
@@ -77,7 +77,7 @@ far worked for us.
 ## Limitations
 
 1. This process does not yet support milestones with a pre-release
-   suffix, like 1.5.0-beta2 This will be a future enhancement.
+   suffix, like 1.5.0-beta2. This will be a future enhancement.
 
 2. The CHANGES.txt file must currently be updated manually.
 
