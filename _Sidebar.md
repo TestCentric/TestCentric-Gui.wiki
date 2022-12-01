@@ -7,5 +7,5 @@
  * **Process**
    - **[[GitHub Issue Labels]]**
    - **Creating a New Release**
-     - **[[Creating a Version 1 GUI Release]]**
+     - **[[Creating a Version 1.x GUI Release]]**
      - **[[Creating a Version 2 GUI Release]]**
