@@ -1,1 +1,1 @@
-<p align="center">Copyright (c) 2018 Charlie Poole</p>
+<p align="center">Copyright (c) 2018-2023 Charlie Poole</p>
