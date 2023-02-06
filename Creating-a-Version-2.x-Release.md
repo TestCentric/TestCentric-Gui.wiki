@@ -4,6 +4,8 @@ This page describes how we create a new 2.x release of the TestCentric GUI, star
 
 > **NOTE:** If you are doing a version 1 release, see [[Creating a Version 1.x Release]].
 
+> **SEE ALSO:** Creating a Version 2.x Release Locally
+
 
 ## Required Permissions
 
