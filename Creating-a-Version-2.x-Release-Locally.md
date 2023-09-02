@@ -22,17 +22,17 @@ Before starting, all issues to be included in the release should have been close
 ```cmd
 checkout main
 git pull
-build -t BuildTestAndPackage --asVersion VERSION`
+build -t BuildTestAndPackage --packageVersion VERSION`
 ```
 
-The `--asVersion` option creates packages for the specific version you are about to release. For VERSION, substitute the full package version, such as `2.1.0` or `2.2.0-beta1`
+The `--packageVersion` option creates packages for the specific version you are about to release. For VERSION, substitute the full package version, such as `2.1.0` or `2.2.0-beta1`
 
 ## Create the Draft Release
 
 3. Create a draft release using the same version you originally specified for the previous command.
 
 ```
-build -t CreateDraftRelease --asVersion VERSION`
+build -t CreateDraftRelease --packageVersion VERSION`
 ```
 
 If necessary, you may run this step multiple times, changing the milestone content as needed. You may also edit the draft release on GitHub, but those changes will be overwritten if you rerun the `CreateDraftRelease` target.
