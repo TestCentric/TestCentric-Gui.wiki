@@ -4,7 +4,7 @@ Charlie Poole has spent more than 40 years as a software developer, designer, pr
 
 The name "TestCentric" comes from the notion of **Test-Centric Development**, an outgrowth of his work as an agile coach over the past 20 years. It signifies an approach where every decision made, from management down to the smallest detail of micro-testing, is verified by a test of some kind.
 
-Now retired, Charlie continues to work on software projects like this one, conduct workshops and accept occasional short-term coaching jobs. See more at Charlie's <a href="http://charliepoole.org">website</a> or his blog, <a href="http://charliepoole.org/blog">It's the Tests</a>.
+Now retired, Charlie continues to work on software projects like this one, conduct workshops and accept occasional short-term coaching jobs. See more at Charlie's <a href="http://charliepoole.org">website</a> or his blog, <a href="http://charliepoole.com">It's the Tests</a>.
 
 <div align="center">
 <a href="http://github.com/CharliePoole">
