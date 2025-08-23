@@ -2,6 +2,8 @@
 
 The TestCentric Project provides a number repositories and associated packages. The GUI Runner package includes everything needed to run tests. We use separate dependent packages to provide separation of concerns and facilitate their use in other applications.
 
+For further information, see [[Latest Package Versions]] and [[Package Dependencies]].
+
 | Repository                | Packages                                        | Type       | Notes   |
 | ------------------------- | ----------------------------------------------- | :--------: | :-----: |
 | TestCentric.Cake.Recipe   | TestCentric.Cake.Recipe                         | NuGet      | Used to build all packages
