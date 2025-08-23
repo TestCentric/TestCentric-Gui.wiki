@@ -1,5 +1,7 @@
 ### Developer Info
  * **[[Packages]]**
+   - [[Latest Versions]]
+   - [[Package Dependencies]]
  * **[[Team Members]]**
  * **Planning**
    - **[[Road Map]]**
