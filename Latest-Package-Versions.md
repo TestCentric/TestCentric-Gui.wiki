@@ -6,7 +6,7 @@ Package Name                                          | Latest<br>Release | Late
 **TestCentric.GuiRunner**                                 | 2.0.0-beta7   | 2.0.0-dev01657  | 2.0.0-beta8
 **TestCentric.Engine**                                    |   "           |   "             |   "
 **TestCentric.Engine.Api**                                |   "           |   "             |   "
-**TestCentric.Agent.Core**                                | 2.1.1         | 2.2.0-dev00011  | 2.2.0
+**TestCentric.Agent.Core**                                | 2.1.1         | 2.2.0-dev00013  | 2.2.0
 **TestCentric.Extensibility**                             | 3.2.0         | 4.0.0-dev00004  | 4.0.0
 **TestCentric.Extensibility.Api**                         |   "           |   "             |   "
 **TestCentric.Metadata**                                  | 3.0.4
