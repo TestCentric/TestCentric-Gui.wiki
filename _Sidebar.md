@@ -1,6 +1,6 @@
 ### Developer Info
  * **[[Repositories and Packages]]**
-   - [[Latest Versions]]
+   - [[Latest Package Versions]]
    - [[Package Dependencies]]
  * **[[Team Members]]**
  * **Planning**
