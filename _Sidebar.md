@@ -1,5 +1,5 @@
 ### Developer Info
- * **[[Packages]]**
+ * **[[Repositories and Packages]]**
    - [[Latest Versions]]
    - [[Package Dependencies]]
  * **[[Team Members]]**
