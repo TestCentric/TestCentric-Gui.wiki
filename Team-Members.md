@@ -17,6 +17,8 @@ Now retired, Charlie continues to work on software projects like this one, condu
 
 ## Roald Wolff
 
+-----
+
 # Past Team Members 
 
 ## Mikkel Nylander Bundgaard
