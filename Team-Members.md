@@ -1,3 +1,5 @@
+# Active Team Members
+
 ## Charlie Poole (TestCentric Project Lead)
 
 Charlie Poole has spent more than 40 years as a software developer, designer, project manager, trainer and coach. After a long career in the government sector, he began working independently in 1996 with clients ranging from Microsoft to government agencies to internet startups. He is one of the authors of the **NUnit** testing framework and led that project from 2004 until 2017.
@@ -12,6 +14,10 @@ Now retired, Charlie continues to work on software projects like this one, condu
 <a href="http://twitter.com/CharliePoole">
   <img src="/TestCentric/testcentric-gui/wiki/images/twitter.svg" title="Charlie Poole - Twitter" height=30 /></a>
 </div>
+
+## Roald Wolff
+
+# Past Team Members 
 
 ## Mikkel Nylander Bundgaard
 
