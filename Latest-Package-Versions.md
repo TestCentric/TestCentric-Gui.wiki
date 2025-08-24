@@ -11,7 +11,7 @@ Package Name                                          | Latest<br>Release | Late
 **TestCentric.Extensibility.Api**                         |   "           |   "             |   "
 **TestCentric.Metadata**                                  | 3.0.4
 **TestCentric.InternalTrace**                             | 1.2.1
-**TestCentric.Extension-Net462PluggableAgent**            | 2.5.2         | 2.6.0-dev00011  | 2.6.0
+**TestCentric.Extension-Net462PluggableAgent**            | 2.5.2         | 2.6.0-dev00013  | 2.6.0
 **testcentric-extension-net462-pluggable-agent**          | "             | "               | "
 **TestCentric.Extension.Net80PluggableAgent**             | 2.5.3         | 2.5.4-dev00002  | 2.5.4
 **testcentric-extension-net80-pluggable-agent**           | "             | "               | "
