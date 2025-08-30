@@ -13,7 +13,7 @@ Package Name                                          | Latest<br>Release | Late
 **TestCentric.InternalTrace**                             | 1.2.1
 **TestCentric.Extension-Net462PluggableAgent**            | 2.5.2         | 2.6.0-dev00016  | 2.6.0
 **testcentric-extension-net462-pluggable-agent**          | "             | "               | "
-**TestCentric.Extension.Net80PluggableAgent**             | 2.5.3         | 2.5.4-dev00006  | 2.5.4
+**TestCentric.Extension.Net80PluggableAgent**             | 2.5.3         | 2.5.4-dev00007  | 2.5.4
 **testcentric-extension-net80-pluggable-agent**           | "             | "               | "
 **TestCentric.Extension.Net60PluggableAgent**             | 2.5.2         | 2.5.3-dev00008  | 2.5.3
 **testcentric-extension-net60-pluggable-agent**           | "             | "               | "
