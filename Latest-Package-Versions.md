@@ -3,7 +3,7 @@
 [![Net80PluggableAgent.CI](https://github.com/TestCentric/net80-pluggable-agent/actions/workflows/net80-pluggable-agent-ci.yml/badge.svg)](https://github.com/TestCentric/net80-pluggable-agent/actions/workflows/net80-pluggable-agent-ci.yml)
 1Package Name                                          | Latest<br>Release | Latest<br>Dev Release | Next<br>Release
 --------------------------------------------------------- | :-----------: | :-------------------: | :-------------:
-**TestCentric.Cake.Recipe**                               | 1.4.0         | 1.4.1-dev00001
+**TestCentric.Cake.Recipe**                               | 1.4.0         | 1.4.1-dev00002
 **TestCentric.GuiRunner**                                 | 2.0.0-beta7   | 2.0.0-dev01669  | 2.0.0-beta8
 **TestCentric.Engine**                                    |   "           |   "             |   "
 **TestCentric.Engine.Api**                                |   "           |   "             |   "
@@ -14,7 +14,7 @@
 **TestCentric.InternalTrace**                             | 1.2.1
 **TestCentric.Extension-Net462PluggableAgent**            | 2.5.2         | 2.6.0-dev00017  | 2.6.0
 **testcentric-extension-net462-pluggable-agent**          | "             | "               | "
-**TestCentric.Extension.Net80PluggableAgent**             | 2.5.3         | 2.5.4-dev00009  | 2.5.4
+**TestCentric.Extension.Net80PluggableAgent**             | 2.5.3         | 2.5.4-dev00010  | 2.5.4
 **testcentric-extension-net80-pluggable-agent**           | "             | "               | "
 **TestCentric.Extension.Net60PluggableAgent**             | 2.5.2         | 2.5.3-dev00008  | 2.5.3
 **testcentric-extension-net60-pluggable-agent**           | "             | "               | "
