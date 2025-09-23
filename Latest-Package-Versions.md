@@ -8,7 +8,7 @@
 **TestCentric.Engine**                                    |   "           |   "             |   "
 **TestCentric.Engine.Api**                                |   "           |   "             |   "
 **TestCentric.Agent.Core**                                | 2.1.1         | 2.2.0-dev00015  | 2.2.0
-**TestCentric.Extensibility**                             | 3.2.0         | 3.3.0-dev00012  | 3.3.0
+**TestCentric.Extensibility**                             | 3.2.0         | 3.3.0-dev00013  | 3.3.0
 **TestCentric.Extensibility.Api**                         |   "           |   "             |   "
 **TestCentric.Metadata**                                  | 3.0.4
 **TestCentric.InternalTrace**                             | 1.2.1
